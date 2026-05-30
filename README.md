@@ -21,7 +21,7 @@
 
 ## 下载安装
 
-从 [Releases](https://github.com/你的用户名/myhermes/releases) 下载最新版 `MyHermes_x64-setup.exe`，安装即用。
+从 [Releases](https://github.com/guanglongcf-coder/myhermes/releases) 下载最新版 `MyHermes_x64-setup.exe`，安装即用。
 
 ## 自行构建
 

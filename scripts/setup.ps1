@@ -2,7 +2,7 @@
 # 准备 MyHermes 构建所需资源
 # 用法: powershell -ExecutionPolicy Bypass -File scripts/setup.ps1
 
-$RepoUrl = "https://github.com/你的用户名/myhermes"
+$RepoUrl = "https://github.com/guanglongcf-coder/myhermes"
 $ResourcesDir = Join-Path $PSScriptRoot "..\src-tauri\resources"
 $ResourcesDir = [System.IO.Path]::GetFullPath($ResourcesDir)
 

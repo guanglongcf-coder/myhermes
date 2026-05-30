@@ -6,7 +6,7 @@
   "description": "Hermes Agent Windows Desktop Client",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/你的用户名/myhermes.git"
+    "url": "git+https://github.com/guanglongcf-coder/myhermes.git"
   },
   "license": "MIT",
   "scripts": {

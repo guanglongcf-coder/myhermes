@@ -4,8 +4,8 @@ version = "0.1.0"
 description = "Hermes Agent Windows Desktop Client — GUI installer, terminal, status monitor & config manager"
 authors = ["myhermes contributors"]
 edition = "2021"
-repository = "https://github.com/你的用户名/myhermes"
-homepage = "https://github.com/你的用户名/myhermes"
+repository = "https://github.com/guanglongcf-coder/myhermes"
+homepage = "https://github.com/guanglongcf-coder/myhermes"
 license = "MIT"
 
 [[bin]]
