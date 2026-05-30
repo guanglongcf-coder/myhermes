@@ -1,0 +1,60 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build output
+dist/
+build/
+
+# Rust
+src-tauri/target/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build logs
+build_log.txt
+build_log*.txt
+build_output.txt
+cargo_build_log.txt
+
+# Generated
+*.exe
+rustup-init.exe
+
+# Installer resources (downloaded at build time)
+src-tauri/resources/
+
+# Temp test artifacts
+temp_hermes/
+temp_hermes_check/
+test_extract/
+simple_test/
+bundled/
+hermes-repo/
+
+# Other
+diskpart.txt
+listpart.txt
