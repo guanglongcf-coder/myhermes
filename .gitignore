@@ -44,6 +44,9 @@ cargo_build_log.txt
 *.exe
 rustup-init.exe
 
+# Release artifacts
+*.zip
+
 # Installer resources (downloaded at build time)
 src-tauri/resources/
 

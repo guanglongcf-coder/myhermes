@@ -19,23 +19,45 @@
 | 📝 **日志查看** | 实时查看 Agent / Gateway 日志 |
 | 🗂️ **系统托盘** | 后台常驻，一键启动/停止 |
 
-## 快速开始
+## 下载安装
 
-### 构建要求
+从 [Releases](https://github.com/你的用户名/myhermes/releases) 下载最新版 `MyHermes_x64-setup.exe`，安装即用。
+
+## 自行构建
+
+### 环境要求
 
 - **Windows 10 17763+**（ConPTY 支持）
 - **Rust MSVC toolchain**: [rustup.rs](https://rustup.rs)
 - **Node.js 18+**: [nodejs.org](https://nodejs.org)
 
-### 构建
+### 步骤
 
 ```bash
+# 1. 下载构建资源（159MB，只需做一次）
+powershell -ExecutionPolicy Bypass -File scripts\setup.ps1
+
+# 2. 安装前端依赖
 npm install
-npm run tauri:dev     # 开发模式
-npm run tauri:build   # 发布构建
+
+# 3. 开发模式运行
+npm run tauri:dev
+
+# 4. 发布构建
+npm run tauri:build
 ```
 
-构建产物在 `src-tauri/target/release/bundle/nsis/`。
+构建产物：`src-tauri/target/release/bundle/nsis/MyHermes_0.1.0_x64-setup.exe`
+
+### 离线构建
+
+如果网络环境受限，可直接下载 `resources-v0.1.0.zip` 解压到 `src-tauri/resources/`：
+
+```bash
+# 手动解压到项目目录
+将 resources-v0.1.0.zip 解压到 src-tauri/ 下
+最终结构: src-tauri/resources/git.exe, python.zip, ...
+```
 
 ## 项目结构
 
@@ -61,6 +83,8 @@ myhermes/
 │   │   ├── process.rs         # 进程管理
 │   │   └── tray.rs            # 系统托盘
 │   └── Cargo.toml
+├── scripts/
+│   └── setup.ps1              # 构建资源准备脚本
 ├── package.json
 └── vite.config.ts
 ```
